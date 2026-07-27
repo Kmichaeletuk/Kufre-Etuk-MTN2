@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f0eb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  color: #2c2c2c;
+}
+
+.card {
+  background: white;
+  max-width: 480px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 50px rgba(0, 0, 0, 0.12);
+}
+
+.hero {
+  height: 260px;
+  background: linear-gradient(135deg, #a8d5a2, #7cb983);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-emoji {
+  font-size: 90px;
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.15));
+}
+
+.badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: #fff;
+  color: #2e7d32;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 50px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.content {
+  padding: 32px 36px 40px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.tagline {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.meta {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #eee;
+}
+
+.meta-item {
+  text-align: center;
+}
+
+.meta-label {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.meta-value {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #7cb983;
+  margin-bottom: 14px;
+}
+
+ul, ol {
+  margin-bottom: 28px;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #444;
+}
+
+ol li {
+  padding-left: 6px;
+}
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+footer span {
+  color: #e57373;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .content {
+    padding: 28px 24px 36px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .meta {
+    gap: 16px;
+  }
+}
